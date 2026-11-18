@@ -1,0 +1,92 @@
+---
+doctype: Reference
+module: im
+function: index
+product: Aurora-Imaging-Library-reference
+version: 1200
+path: "Reference / im"
+json_schema: 1
+---
+
+# im
+
+> The functions prefixed with Mim make up the Image Processing module. The basic Image Processing module allows the user to perform point-to-point, statistical, spatial filtering, morphological, wavelet, and geometric transformation operations. These operations allow you to perform image enhancements, distortion corrections, and analyses.
+
+## Mim functions
+
+- [MimAlloc](MimAlloc.md)
+- [MimAllocResult](MimAllocResult.md)
+- [MimArith](MimArith.md)
+- [MimArithMultiple](MimArithMultiple.md)
+- [MimAugment](MimAugment.md)
+- [MimBinarize](MimBinarize.md)
+- [MimBinarizeAdaptive](MimBinarizeAdaptive.md)
+- [MimBoundingBox](MimBoundingBox.md)
+- [MimClip](MimClip.md)
+- [MimClose](MimClose.md)
+- [MimConnectMap](MimConnectMap.md)
+- [MimControl](MimControl.md)
+- [MimConvert](MimConvert.md)
+- [MimConvolve](MimConvolve.md)
+- [MimCountDifference](MimCountDifference.md)
+- [MimDeadPixelCorrection](MimDeadPixelCorrection.md)
+- [MimDeinterlace](MimDeinterlace.md)
+- [MimDetectEvent](MimDetectEvent.md)
+- [MimDifferential](MimDifferential.md)
+- [MimDilate](MimDilate.md)
+- [MimDistance](MimDistance.md)
+- [MimDraw](MimDraw.md)
+- [MimEdgeDetect](MimEdgeDetect.md)
+- [MimErode](MimErode.md)
+- [MimFilterAdaptive](MimFilterAdaptive.md)
+- [MimFilterBinomial](MimFilterBinomial.md)
+- [MimFilterMajority](MimFilterMajority.md)
+- [MimFindExtreme](MimFindExtreme.md)
+- [MimFindOrientation](MimFindOrientation.md)
+- [MimFlatField](MimFlatField.md)
+- [MimFlip](MimFlip.md)
+- [MimFree](MimFree.md)
+- [MimGet](MimGet.md)
+- [MimGetResult1d](MimGetResult1d.md)
+- [MimGetResult2d](MimGetResult2d.md)
+- [MimGetResult](MimGetResult.md)
+- [MimGetResultSingle](MimGetResultSingle.md)
+- [MimHistogram](MimHistogram.md)
+- [MimHistogramEqualize](MimHistogramEqualize.md)
+- [MimHistogramEqualizeAdaptive](MimHistogramEqualizeAdaptive.md)
+- [MimInquire](MimInquire.md)
+- [MimLabel](MimLabel.md)
+- [MimLocateDifference](MimLocateDifference.md)
+- [MimLocateEvent](MimLocateEvent.md)
+- [MimLocatePeak1d](MimLocatePeak1d.md)
+- [MimLutMap](MimLutMap.md)
+- [MimMatch](MimMatch.md)
+- [MimMorphic](MimMorphic.md)
+- [MimMorphicShape](MimMorphicShape.md)
+- [MimOpen](MimOpen.md)
+- [MimPolarTransform](MimPolarTransform.md)
+- [MimProjection](MimProjection.md)
+- [MimPut](MimPut.md)
+- [MimRank](MimRank.md)
+- [MimRearrange](MimRearrange.md)
+- [MimRemap](MimRemap.md)
+- [MimResize](MimResize.md)
+- [MimRestore](MimRestore.md)
+- [MimRotate](MimRotate.md)
+- [MimSave](MimSave.md)
+- [MimShift](MimShift.md)
+- [MimStatCalculate](MimStatCalculate.md)
+- [MimStream](MimStream.md)
+- [MimThick](MimThick.md)
+- [MimThin](MimThin.md)
+- [MimTransform](MimTransform.md)
+- [MimTranslate](MimTranslate.md)
+- [MimUnwarpAlongPath](MimUnwarpAlongPath.md)
+- [MimWarp](MimWarp.md)
+- [MimWarpList](MimWarpList.md)
+- [MimWatershed](MimWatershed.md)
+- [MimWaveletDenoise](MimWaveletDenoise.md)
+- [MimWaveletSetFilter](MimWaveletSetFilter.md)
+- [MimWaveletTransform](MimWaveletTransform.md)
+- [MimZoneOfInfluence](MimZoneOfInfluence.md)
+
